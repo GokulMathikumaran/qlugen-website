@@ -33,7 +33,7 @@ A business website designed to communicate Qlugen's brand and offerings through 
 
 [Explore the live website](https://qlugen.com/)
 
-<!-- Homepage preview: ![QLUGEN homepage](./qlugen-homepage.png) — uncomment after uploading the screenshot. -->
+![QLUGEN homepage](./qlugen-homepage.png)
 
 ## Designer & Developer
 
